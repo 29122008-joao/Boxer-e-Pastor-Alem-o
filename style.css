@@ -1,0 +1,113 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f8;
+    color: #222;
+    margin: 0;
+    padding: 0;
+  }
+  
+  header {
+    background-color: #1e3a8a;
+    color: #ffffff;
+    text-align: center;
+    padding: 40px 20px;
+  }
+  
+  /* Container das 3 colunas */
+  .layout-tres-colunas {
+    display: flex;
+    align-items: flex-start; /* Faz cada caixa ter a altura do seu próprio texto */
+    gap: 20px;
+    max-width: 1350px;
+    margin: 30px auto;
+    padding: 0 20px;
+  }
+  
+  /* Colunas da Esquerda e Direita */
+  .coluna-lateral {
+    flex: 1; /* Ocupa 1 parte da largura */
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+    line-height: 1.5;
+    font-size: 0.95rem;
+  }
+  
+  .foto-topo {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 6px;
+    margin-bottom: 12px;
+  }
+  
+  .coluna-lateral h3 {
+    color: #1e3a8a;
+    margin: 0 0 12px 0;
+    border-bottom: 2px solid #e5e7eb;
+    padding-bottom: 6px;
+  }
+  
+  .coluna-lateral h4 {
+    color: #374151;
+    margin: 14px 0 6px 0;
+  }
+  
+  .coluna-lateral ul {
+    padding-left: 18px;
+    margin: 0;
+  }
+  
+  .coluna-lateral li {
+    margin-bottom: 6px;
+  }
+  
+  /* Coluna Principal do Centro */
+  .coluna-centro {
+    flex: 2.2; /* Ocupa mais que o dobro de largura das laterais */
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+  }
+  
+  /* Estilos internos da coluna do centro (mantidos) */
+  .bloco-texto {
+    overflow: auto;
+    line-height: 1.6;
+  }
+  
+  .foto-esquerda {
+    float: left;
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-right: 20px;
+    margin-bottom: 10px;
+  }
+  
+  .foto-direita {
+    float: right;
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-left: 20px;
+    margin-bottom: 10px;
+  }
+  
+  hr {
+    border: 0;
+    border-top: 1px solid #e5e7eb;
+    margin: 25px 0;
+  }
+  
+  /* Responsivo: no celular empilha tudo uma embaixo da outra */
+  @media (max-width: 1000px) {
+    .layout-tres-colunas {
+      flex-direction: column;
+    }
+  }
+  
